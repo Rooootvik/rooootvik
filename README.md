@@ -28,8 +28,7 @@ I work on **evaluation infrastructure for AI systems**: translating realistic en
 | Invisible Technologies / Meridial Marketplace | AI benchmark engineering, coding-agent evaluation and task authoring |
 | DataAnnotation | AI evaluation and code-quality assessment |
 | Label Your Data | QA annotation, project management and human-feedback data workflows |
-| Amazon | AI/ML data operations |
-| Enforcement Directorate | System analysis and software systems |
+| Amazon | AI/ML Data Engineer |
 
 **Education:** B.Tech in Information Technology — Netaji Subhas University of Technology (NSUT), Delhi.
 
