@@ -19,18 +19,19 @@ $ build      Reproducible tasks, independent graders, ML and vision pipelines
 $ standard   Evidence over assertions; correctness before release
 ```
 
-I work on **evaluation infrastructure for AI systems**: translating realistic engineering requirements into measurable tasks, investigating agent failures, and validating outputs through independent tests and statistical comparisons. My interests span graph machine learning, multimodal data quality, systems verification and application architecture.
+I work on **evaluation infrastructure for AI systems**: translating realistic engineering requirements into measurable tasks, investigating agent failures, and validating outputs through independent tests and statistical comparisons. My work spans enterprise GenAI, RAG and ML data pipelines, graph machine learning, multimodal data quality, systems verification and application architecture.
 
 ### Professional experience
 
-| Organisation | Focus |
+| Organisation | Role and focus |
 | :--- | :--- |
-| Invisible Technologies / Meridial Marketplace | AI benchmark engineering, coding-agent evaluation and task authoring |
-| DataAnnotation | AI evaluation and code-quality assessment |
-| Label Your Data | QA annotation, project management and human-feedback data workflows |
-| Amazon | AI/ML Data Engineer |
+| Invisible Technologies / Meridial Marketplace | AI Benchmark Engineer & Evaluator — Frontier coding and reasoning benchmarks, adversarial task design, independent graders and reproducible evaluation workflows. |
+| Amazon | AI/ML Data Engineer — LLM evaluation and A/B benchmarks, Bedrock RAG, AWS-based ETL, SageMaker data preparation, compliance audits and MLOps automation. |
+| Handshake | Coding-agent evaluation (work focus) — Repository-grounded tasks, reference solutions, deterministic tests, side-by-side model comparisons and behavioural grading. |
+| DataAnnotation | AI Evaluator — Coding and multimodal evaluation, localised language assessment, adversarial prompting and safety review. |
+| Label Your Data | QA Annotator & Project Manager — Motion and pose annotation QA, gold-standard guidelines, workflow automation and remote team coordination. |
 
-**Education:** B.Tech in Information Technology — Netaji Subhas University of Technology (NSUT), Delhi.
+**Education:** B.Tech in Information Technology — Netaji Subash Institute of Technology (NSIT), Delhi, 2018–2022.
 
 ## 02 / Evaluation Architecture
 
@@ -140,6 +141,30 @@ These descriptions summarise technical scope. Client task contents, private repo
 
 </details>
 
+<!-- expanded-work -->
+### Enterprise AI, data engineering and applied software
+
+| Project | Engineering scope |
+| :--- | :--- |
+| **LLM evaluation & RAG** | Conversational AI evaluation harnesses, A/B benchmarks and retrieval-augmented generation with vector databases. Stack: Amazon Bedrock, RAG, Vector databases. |
+| **Serverless ETL & MLOps** | Orchestrated text-data processing for ML fine-tuning, automated compliance audits and quality-control workflows. Stack: AWS Glue, Airflow, Step Functions, SageMaker, Python, SQL. |
+| **Scalable AI middleware** | Python API backend for LLM request handling, Redis rate limiting and containerised deployment. Stack: FastAPI, Redis, Docker. |
+| **Real-time analytics pipeline** | REST API ingestion, JSON normalisation, relational schema design and KPI reporting. Stack: PostgreSQL, SQL, REST, Excel. |
+| **Multimodal RLHF & safety evaluation** | Voice, video, screen-sharing and localised language evaluations, with adversarial safety testing and comparative review. Stack: RLHF, SFT, Red teaming. |
+| **Conversational AI agent** | Bidirectional chat with LLM API integration and backend conversation-history management. Stack: Node.js, Express, Socket.IO. |
+
+<details>
+<summary><strong>Additional application and academic projects</strong></summary>
+
+- **Video annotation co-pilot:** Label Studio and Gemini API automation for action-segmentation prompt drafting.
+- **NLP and customer insights:** Customer-feedback analysis and Power BI sentiment trends; academic NLTK and scikit-learn classifiers.
+- **Huffman file compression:** Lossless C++ text compression and decompression with a binary symbol table.
+- **Full-stack applications:** E-commerce, digital project marketplace, simulated cryptocurrency trading and interactive RGB colour game.
+- **Algorithms and distributed computing:** Sorting visualisation, Hadoop/HDFS workflows and Spark/MapReduce coursework.
+
+</details>
+<!-- /expanded-work -->
+
 ## 04 / Technical Stack
 
 ### AI / ML & Computer Vision
@@ -195,6 +220,12 @@ These descriptions summarise technical scope. Client task contents, private repo
 <img src="https://img.shields.io/badge/CVAT-0F766E?style=for-the-badge" alt="CVAT"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </div>
+
+<!-- expanded-stack -->
+### Cloud, MLOps and data infrastructure
+
+AWS Bedrock · SageMaker · AWS Glue · Step Functions · Apache Airflow · FastAPI · Redis · PostgreSQL · MongoDB · Spark · Hadoop · Power BI · scikit-learn · NLTK · Express.js · Socket.IO
+<!-- /expanded-stack -->
 
 ## 05 / GitHub Engineering Telemetry
 
