@@ -13,7 +13,7 @@
 ## 01 / Engineering Profile
 
 ```text
-$ role       AI Benchmark Engineer | ML Engineer | Software Developer
+$ role       Senior AI/ML Data Engineer @ Amazon | AI Benchmark Engineer | Software Developer
 $ focus      Coding-agent evaluation, adversarial testing, RLHF / SFT
 $ build      Reproducible tasks, independent graders, ML and vision pipelines
 $ standard   Evidence over assertions; correctness before release
@@ -25,13 +25,13 @@ I work on **evaluation infrastructure for AI systems**: translating realistic en
 
 | Organisation | Role and focus |
 | :--- | :--- |
+| Amazon | Senior AI/ML Data Engineer — LLM evaluation and A/B benchmarks, Bedrock RAG, AWS-based ETL, SageMaker data preparation, compliance audits and MLOps automation. |
 | Invisible Technologies / Meridial Marketplace | AI Benchmark Engineer & Evaluator — Frontier coding and reasoning benchmarks, adversarial task design, independent graders and reproducible evaluation workflows. |
-| Amazon | AI/ML Data Engineer — LLM evaluation and A/B benchmarks, Bedrock RAG, AWS-based ETL, SageMaker data preparation, compliance audits and MLOps automation. |
 | Handshake | Coding-agent evaluation (work focus) — Repository-grounded tasks, reference solutions, deterministic tests, side-by-side model comparisons and behavioural grading. |
 | DataAnnotation | AI Evaluator — Coding and multimodal evaluation, localised language assessment, adversarial prompting and safety review. |
 | Label Your Data | QA Annotator & Project Manager — Motion and pose annotation QA, gold-standard guidelines, workflow automation and remote team coordination. |
 
-**Education:** B.Tech in Information Technology — Netaji Subash Institute of Technology (NSIT), Delhi, 2018–2022.
+**Education:** B.Tech in Information Technology — Netaji Subhas Institute of Technology (NSIT), Delhi, 2018–2022.
 
 ## 02 / Evaluation Architecture
 
