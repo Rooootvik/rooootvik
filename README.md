@@ -5,7 +5,6 @@
 <a href="https://www.linkedin.com/in/rutvikw/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/rooootvik/portfolio"><img src="https://img.shields.io/badge/Portfolio%20source-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source"/></a>
   <a href="https://github.com/rooootvik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-  <!-- Add a mailto badge here only if you want to publish a professional email. -->
 </div>
 
 ---
@@ -25,7 +24,7 @@ I work on **evaluation infrastructure for AI systems**: translating realistic en
 
 | Organisation | Role and focus |
 | :--- | :--- |
-| Amazon | Senior AI/ML Data Engineer — LLM evaluation and A/B benchmarks, Bedrock RAG, AWS-based ETL, SageMaker data preparation, compliance audits and MLOps automation. |
+| Amazon | Senior AI/ML Data Engineer — machine-learning data pipelines and LLM evaluation. |
 | Invisible Technologies / Meridial Marketplace | AI Benchmark Engineer & Evaluator — Frontier coding and reasoning benchmarks, adversarial task design, independent graders and reproducible evaluation workflows. |
 | Handshake | Coding-agent evaluation (work focus) — Repository-grounded tasks, reference solutions, deterministic tests, side-by-side model comparisons and behavioural grading. |
 | DataAnnotation | AI Evaluator — Coding and multimodal evaluation, localised language assessment, adversarial prompting and safety review. |
@@ -100,31 +99,8 @@ This is a conceptual evaluation workflow, not a claim that all the components fo
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/LLM-Evaluation-0E7490?style=flat-square" alt="LLM evaluation"/>
 </td>
-<td width="50%" valign="top">
-<h3>Graph Neural Network Evaluation</h3>
-<p><strong>Selected professional work · Fraud detection</strong></p>
-<p>Worked with a relation-aware GNN benchmark for camouflage-resistant fraud detection, contrasting learned neighbour selection and relation aggregation with GraphSAGE and alternative aggregation methods.</p>
-<ul>
-<li>Independent held-out ROC-AUC and macro recall verification</li>
-<li>Baseline and ablation comparison across two datasets</li>
-<li>Checkpoint and prediction validation</li>
-<li>Graph homophily and data-integrity checks</li>
-</ul>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/Graph%20ML-GNN-7C3AED?style=flat-square" alt="Graph ML"/>
-<img src="https://img.shields.io/badge/Evaluation-Ablation%20Studies-0891B2?style=flat-square" alt="Ablation studies"/>
-</td>
 </tr>
 </table>
-
-### Selected evaluation and systems work
-
-| Area | Engineering focus |
-| :--- | :--- |
-| **Agent behaviour and architectural review** | Assessing whether changes are supported by source evidence, whether scope is justified, and whether reports are reproducible. |
-| **Compiler and build-system evaluation** | Reviewing compiler-driver and runtime configuration reasoning, cross-compilation assumptions, regression-test proposals and verification limitations. |
-| **Full-stack agent evaluation** | Reviewing changes in large TypeScript applications, state management, asynchronous cleanup, build constraints and dependency integrity. |
-| **Digital design verification** | Work with timing-constraint tasks covering clock domains, min/max I/O timing, board and pad delays, and static timing analysis in OpenSTA/Yosys flows. |
 
 These descriptions summarise technical scope. Client task contents, private repositories, hidden labels, internal grading materials and model-specific traces are not distributed here. Agent-generated solutions are not represented as my own upstream contributions.
 
@@ -133,7 +109,7 @@ These descriptions summarise technical scope. Client task contents, private repo
 
 | Project | Architecture |
 | :--- | :--- |
-| CLI Coding Agent Evaluation Harness | Isolated Git sandboxes, automated grading, structured telemetry and token-efficiency reporting. |
+| CLI Coding Agent Evaluation Harness | Isolated Git workspaces and automated grading. |
 | Automated Joint & Pose Action Tracker | Python and MediaPipe landmarks to structured pose/action descriptions for annotation workflows. |
 | Video Segmentation & Action Analysis | Python video slicing and Gemini multimodal subject-action analysis. |
 | Real-Time Face Mask Detection | OpenCV frame processing and TensorFlow classification. |
@@ -146,11 +122,9 @@ These descriptions summarise technical scope. Client task contents, private repo
 
 | Project | Engineering scope |
 | :--- | :--- |
-| **LLM evaluation & RAG** | Conversational AI evaluation harnesses, A/B benchmarks and retrieval-augmented generation with vector databases. Stack: Amazon Bedrock, RAG, Vector databases. |
-| **Serverless ETL & MLOps** | Orchestrated text-data processing for ML fine-tuning, automated compliance audits and quality-control workflows. Stack: AWS Glue, Airflow, Step Functions, SageMaker, Python, SQL. |
 | **Scalable AI middleware** | Python API backend for LLM request handling, Redis rate limiting and containerised deployment. Stack: FastAPI, Redis, Docker. |
 | **Real-time analytics pipeline** | REST API ingestion, JSON normalisation, relational schema design and KPI reporting. Stack: PostgreSQL, SQL, REST, Excel. |
-| **Multimodal RLHF & safety evaluation** | Voice, video, screen-sharing and localised language evaluations, with adversarial safety testing and comparative review. Stack: RLHF, SFT, Red teaming. |
+| **Multimodal & safety evaluation** | Human-feedback evaluation and adversarial safety testing. Stack: RLHF, SFT, Red teaming. |
 | **Conversational AI agent** | Bidirectional chat with LLM API integration and backend conversation-history management. Stack: Node.js, Express, Socket.IO. |
 
 <details>
